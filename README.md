@@ -1,8 +1,8 @@
 # TUSHAR SINGLA - Portfolio
 
-## 🎉 Pure React Portfolio (No Next.js!)
+## 🎉 Pure React Portfolio
 
-This is a clean, multi-page React portfolio built with Vite. **No Next.js, no PWA, no errors!**
+This is a clean, multi-page React portfolio built with Vite.
 
 ### ✅ Features:
 - Multiple pages with React Router
@@ -89,6 +89,4 @@ Upload the `dist` folder to:
 - Location: Bengaluru, India
 - LinkedIn: tusharsingla2802
 
----
 
-**Made with ❤️ - This WILL work!** 🎉
